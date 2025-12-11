@@ -1,0 +1,152 @@
+{
+  "1": {
+    "max_client_latency": 0.2655418987232954,
+    "compute_aggregate_latency": 0.2655418987232954,
+    "client_count": 10
+  },
+  "2": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "3": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "4": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "5": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "6": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "7": {
+    "max_client_latency": 0.33262796159427777,
+    "compute_aggregate_latency": 0.33262796159427777,
+    "client_count": 10
+  },
+  "8": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "9": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "10": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "11": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "12": {
+    "max_client_latency": 0.33262796159427777,
+    "compute_aggregate_latency": 0.33262796159427777,
+    "client_count": 10
+  },
+  "13": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "14": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "15": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "16": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "17": {
+    "max_client_latency": 0.33262796159427777,
+    "compute_aggregate_latency": 0.33262796159427777,
+    "client_count": 10
+  },
+  "18": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "19": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "20": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "21": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "22": {
+    "max_client_latency": 0.33262796159427777,
+    "compute_aggregate_latency": 0.33262796159427777,
+    "client_count": 10
+  },
+  "23": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "24": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "25": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "26": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "27": {
+    "max_client_latency": 0.33262796159427777,
+    "compute_aggregate_latency": 0.33262796159427777,
+    "client_count": 10
+  },
+  "28": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  },
+  "29": {
+    "max_client_latency": 0.4610685216558175,
+    "compute_aggregate_latency": 0.4610685216558175,
+    "client_count": 10
+  },
+  "30": {
+    "max_client_latency": 0.27585739241184437,
+    "compute_aggregate_latency": 0.27585739241184437,
+    "client_count": 10
+  }
+}

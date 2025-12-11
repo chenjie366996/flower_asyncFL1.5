@@ -1,0 +1,122 @@
+{
+  "1": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.3098867520727332
+  },
+  "2": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.010513108825950579
+  },
+  "3": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.01222810069559399
+  },
+  "4": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.030400602952127598
+  },
+  "5": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.053151658122016554
+  },
+  "6": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.030756151475544002
+  },
+  "7": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.13880777034061165
+  },
+  "8": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.034029359660888825
+  },
+  "9": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.021026217651901158
+  },
+  "10": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "11": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.02445620139118798
+  },
+  "12": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.060801205904255196
+  },
+  "13": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "14": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "15": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.10630331624403311
+  },
+  "16": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "17": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "18": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.320795510501264
+  },
+  "19": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "20": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "21": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "22": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "23": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "24": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "25": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "26": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "27": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.09538471216715794
+  },
+  "28": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "29": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.0
+  },
+  "30": {
+    "max_client_latency": 0.0,
+    "aggregate_latency": 0.4720270991863723
+  }
+}

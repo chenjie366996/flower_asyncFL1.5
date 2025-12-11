@@ -1,0 +1,14 @@
+{
+  "1": {
+    "max_client_latency": 0.42714559133843577,
+    "aggregate_latency": 1.6750633716583252
+  },
+  "2": {
+    "max_client_latency": 0.42714559133843577,
+    "aggregate_latency": 1.697251796722412
+  },
+  "3": {
+    "max_client_latency": 0.19080573108429782,
+    "aggregate_latency": 1.7012248039245605
+  }
+}

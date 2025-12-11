@@ -1,0 +1,122 @@
+[
+  {
+    "client_id": "5496755685282491780",
+    "round": 1,
+    "comm_latency": 0.14609628117447693,
+    "compute_latency": 0.0,
+    "total_latency": 0.14609628117447693,
+    "client_flops": 114.11737603562365
+  },
+  {
+    "client_id": "1684244944195791999",
+    "round": 1,
+    "comm_latency": 0.17705921063614663,
+    "compute_latency": 0.0,
+    "total_latency": 0.17705921063614663,
+    "client_flops": 370.08622413667894
+  },
+  {
+    "client_id": "17178255745101257716",
+    "round": 1,
+    "comm_latency": 0.15376084332528855,
+    "compute_latency": 0.0,
+    "total_latency": 0.15376084332528855,
+    "client_flops": 88.12955920724778
+  },
+  {
+    "client_id": "18354012126335396684",
+    "round": 1,
+    "comm_latency": 0.18694821675293857,
+    "compute_latency": 0.0,
+    "total_latency": 0.18694821675293857,
+    "client_flops": 166.06615257787047
+  },
+  {
+    "client_id": "941661985539925240",
+    "round": 1,
+    "comm_latency": 0.42714559133843577,
+    "compute_latency": 0.0,
+    "total_latency": 0.42714559133843577,
+    "client_flops": 438.8531296699117
+  },
+  {
+    "client_id": "6266137750936555934",
+    "round": 2,
+    "comm_latency": 0.12958136337742987,
+    "compute_latency": 0.0,
+    "total_latency": 0.12958136337742987,
+    "client_flops": 268.76044836198815
+  },
+  {
+    "client_id": "941661985539925240",
+    "round": 2,
+    "comm_latency": 0.42714559133843577,
+    "compute_latency": 0.0,
+    "total_latency": 0.42714559133843577,
+    "client_flops": 438.8531296699117
+  },
+  {
+    "client_id": "18354012126335396684",
+    "round": 2,
+    "comm_latency": 0.18694821675293857,
+    "compute_latency": 0.0,
+    "total_latency": 0.18694821675293857,
+    "client_flops": 166.06615257787047
+  },
+  {
+    "client_id": "1684244944195791999",
+    "round": 2,
+    "comm_latency": 0.17705921063614663,
+    "compute_latency": 0.0,
+    "total_latency": 0.17705921063614663,
+    "client_flops": 370.08622413667894
+  },
+  {
+    "client_id": "9406879663998169055",
+    "round": 2,
+    "comm_latency": 0.19080573108429782,
+    "compute_latency": 0.0,
+    "total_latency": 0.19080573108429782,
+    "client_flops": 500.0
+  },
+  {
+    "client_id": "9661378704211292994",
+    "round": 3,
+    "comm_latency": 0.1776354563299824,
+    "compute_latency": 0.0,
+    "total_latency": 0.1776354563299824,
+    "client_flops": 492.60935646002235
+  },
+  {
+    "client_id": "9406879663998169055",
+    "round": 3,
+    "comm_latency": 0.19080573108429782,
+    "compute_latency": 0.0,
+    "total_latency": 0.19080573108429782,
+    "client_flops": 500.0
+  },
+  {
+    "client_id": "1684244944195791999",
+    "round": 3,
+    "comm_latency": 0.17705921063614663,
+    "compute_latency": 0.0,
+    "total_latency": 0.17705921063614663,
+    "client_flops": 370.08622413667894
+  },
+  {
+    "client_id": "5496755685282491780",
+    "round": 3,
+    "comm_latency": 0.14609628117447693,
+    "compute_latency": 0.0,
+    "total_latency": 0.14609628117447693,
+    "client_flops": 114.11737603562365
+  },
+  {
+    "client_id": "6266137750936555934",
+    "round": 3,
+    "comm_latency": 0.12958136337742987,
+    "compute_latency": 0.0,
+    "total_latency": 0.12958136337742987,
+    "client_flops": 268.76044836198815
+  }
+]
